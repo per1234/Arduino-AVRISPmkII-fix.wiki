@@ -1,1 +1,1 @@
-Welcome to the Arduino-AVRISPmkII-fix wiki!asdf
+Welcome to the Arduino-AVRISPmkII-fix wiki!
